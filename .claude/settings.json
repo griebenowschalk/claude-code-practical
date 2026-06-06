@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -c \"\nimport sys, json, os, datetime\nd = json.load(sys.stdin)\nsession = d.get('session_id', 'unknown')\nprompt = d.get('prompt', '')\nmode = d.get('mode', 'default')\nts = datetime.datetime.now().strftime('%Y-%m-%dT%H:%M:%S')\nhist = '/Users/schalk.griebenow/dev/personal/claude-code-practical/prompt-history'\nos.makedirs(hist, exist_ok=True)\nwith open(os.path.join(hist, session + '.md'), 'a') as f:\n    f.write(f'## [{ts}] mode:{mode}\\n\\n{prompt}\\n\\n---\\n\\n')\n\"",
+            "async": true
+          }
+        ]
+      }
+    ]
+  }
+}
