@@ -2,6 +2,11 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+Whenever working with any third-party library or framework, you MUST look up
+the official documentation for the version in use to ensure you're working with
+up-to-date and correct information — use the `docs-explorer` subagent for
+efficient, parallel documentation lookup rather than guessing from training data.
+
 ## Commands
 
 ```bash

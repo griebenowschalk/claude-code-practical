@@ -1,0 +1,12 @@
+diff --git a/dist/index.js b/dist/index.js
+index 702f0e272d665fdc6cd1dd2c98f4c06cf9506f76..af8f30099af6677639547e360ddea18b6a67ca20 100644
+--- a/dist/index.js
++++ b/dist/index.js
+@@ -3,6 +3,7 @@
+  * @module
+  * @mergeModuleWith <project>
+  */
++export { DEFAULT_MIGRATION_LOCK_TABLE, DEFAULT_MIGRATION_TABLE, } from './migration/migrator.js';
+ export * from './kysely.js';
+ export * from './query-creator.js';
+ export * from './query-finalizer.js';
